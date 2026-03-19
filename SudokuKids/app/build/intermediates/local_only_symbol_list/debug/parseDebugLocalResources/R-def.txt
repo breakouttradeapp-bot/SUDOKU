@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_splash_logo
+mipmap ic_launcher
+mipmap ic_launcher_round
+raw click
+raw correct
+raw lose
+raw music_bg
+raw sound_click
+raw sound_correct
+raw sound_hint
+raw sound_win
+raw sound_wrong
+raw win
+raw wrong
+string app_name
+style Theme.SudokuKids
+style Theme.SudokuKids.Splash

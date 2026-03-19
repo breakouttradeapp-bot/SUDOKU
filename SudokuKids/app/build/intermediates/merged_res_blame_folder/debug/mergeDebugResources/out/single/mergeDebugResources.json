@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_sound_correct.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/sound_correct.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_sound_click.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/sound_click.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_click.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/click.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_win.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/win.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_correct.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/correct.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_sound_hint.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/sound_hint.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_sound_win.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/sound_win.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.sudokukids.app-main-81:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_lose.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/lose.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.sudokukids.app-main-81:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.sudokukids.app-main-81:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_sound_wrong.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/sound_wrong.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_music_bg.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/music_bg.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/raw_wrong.mp3.flat",
+        "source": "com.sudokukids.app-main-81:/raw/wrong.mp3"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/drawable_ic_splash_logo.xml.flat",
+        "source": "com.sudokukids.app-main-81:/drawable/ic_splash_logo.xml"
+    },
+    {
+        "merged": "com.sudokukids.app-debug-79:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.sudokukids.app-main-81:/drawable/ic_launcher_background.xml"
+    }
+]
